@@ -239,14 +239,16 @@ function StretchText({ text, startAt = 0 }) {
   return (
     <span className="fx-elastic" aria-label={text}>
       {Array.from(shown).map((char, i) => (
-        <span
-          className="sun-stretch-letter"
-          key={i}
-          style={{ "--li": i }}
-          aria-hidden="true"
-        >
-          {char === " " ? "\u00A0" : char}
-        </span>
+        char === " " ? " " : (
+          <span
+            className="sun-stretch-letter"
+            key={i}
+            style={{ "--li": i }}
+            aria-hidden="true"
+          >
+            {char}
+          </span>
+        )
       ))}
     </span>
   );

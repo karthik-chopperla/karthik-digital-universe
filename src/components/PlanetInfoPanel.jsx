@@ -540,9 +540,18 @@ function SunView({ info, onWarp }) {
             <KineticText text="Welcome to Chiranjeevi Karthik Chopperla's Solar Universe" startAt={500} />
           </span>
 
-          <div className="sun-name-reveal sun-rise" style={rise(0.6)}>
-            <StretchText text="CHIRANJEEVI KARTHIK" startAt={700} />
-          </div>
+          <h1
+            className="sun-name-reveal sun-rise"
+            style={rise(0.6)}
+            aria-label="CHIRANJEEVI KARTHIK CHOPPERLA"
+          >
+            <span className="sun-name-line" aria-hidden="true">
+              <StretchText text="CHIRANJEEVI KARTHIK" startAt={700} />
+            </span>
+            <span className="sun-name-line" aria-hidden="true">
+              <StretchText text="CHOPPERLA" startAt={700} />
+            </span>
+          </h1>
 
           <h2 className="sun-role-reveal sun-rise" style={rise(0.8)}>
             <Typewriter text={PROFILE.title} />

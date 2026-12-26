@@ -1019,6 +1019,11 @@
   animation: none;
 }
 
+.theme-sun .sun-name-line {
+  display: block;
+  white-space: nowrap;
+}
+
 /* keep the old whole-block hover glow from ghosting behind the letters */
 .theme-sun .sun-profile-content .sun-name-reveal:hover {
   text-shadow: none;

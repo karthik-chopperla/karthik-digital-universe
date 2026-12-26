@@ -1002,16 +1002,16 @@
    Hover a letter -> that letter stretches again.
    ===================================================================== */
 .theme-sun .sun-name-reveal .fx-elastic {
-  display: inline;
+  display: inline-block;
   max-width: 100%;
   padding: .3em .05em .05em;            /* room above for the stretch */
   font-family: "Bodoni Moda", serif;
   font-weight: 700;
-  font-size: clamp(30px, 7.5cqw, 64px);
+  font-size: clamp(18px, 6cqw, 64px);
   line-height: 1.1;
   letter-spacing: .04em;
   text-transform: uppercase;
-  white-space: normal;
+  white-space: nowrap;
   color: #fff8e8;
   background: none;
   -webkit-text-fill-color: initial;

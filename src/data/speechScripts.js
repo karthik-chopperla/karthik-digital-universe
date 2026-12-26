@@ -1,5 +1,5 @@
 
-import { PLANET_INFO, PROFILE, ACHIEVEMENTS } from "./portfolioData";
+import { PLANET_INFO, PROFILE, ACHIEVEMENTS } from "./portfolioData.js";
 
 // Turns written text into text that text-to-speech reads naturally.
 export function speakable(text = "") {
@@ -80,11 +80,10 @@ const builders = {
     const info = PLANET_INFO.earth;
     const out = [
       S("Earth. Projects."),
-      S(`There are ${info.projects.length} listed projects and solutions.`),
-      S("Another project is Neural Network From Scratch, a handwritten digit recognition system developed using Python and NumPy."),
-      S("Instead of relying on frameworks like TensorFlow or PyTorch, I implemented the neural network's learning process from the ground up, including forward propagation, backpropagation, and the Adam optimizer."),
-      S("The network achieved 97.78 percent accuracy on the test dataset."),
-      S("I also developed an interactive browser-based visualization where users can draw digits and explore neuron activations, network connections, and training progress."),
+      S("Featured project: Neural Network From Scratch."),
+      S("It is a handwritten digit recognition system built using Python and NumPy, implementing the neural network learning process without TensorFlow or PyTorch."),
+      S("The model uses forward propagation, backpropagation, and the Adam optimizer, and achieved 97.78 percent accuracy on the test dataset."),
+      S("The interactive browser-based visualization lets users draw digits and explore predictions, neuron activations, network connections, and training progress."),
     ];
 
     info.projects
